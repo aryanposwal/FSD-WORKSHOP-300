@@ -1,0 +1,40 @@
+### Health Check
+GET http://localhost:5000/api/health
+
+### Login as Admin
+POST http://localhost:5000/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "admin@hrms.local",
+  "password": "Admin@123"
+}
+
+### Get Dashboard (paste token below)
+@token = PASTE_JWT_TOKEN_HERE
+GET http://localhost:5000/api/dashboard
+Authorization: Bearer {{token}}
+
+### List Employees
+GET http://localhost:5000/api/employees
+Authorization: Bearer {{token}}
+
+### List Departments
+GET http://localhost:5000/api/departments
+Authorization: Bearer {{token}}
+
+### List Attendance
+GET http://localhost:5000/api/attendance
+Authorization: Bearer {{token}}
+
+### List Leaves
+GET http://localhost:5000/api/leaves
+Authorization: Bearer {{token}}
+
+### List Payroll
+GET http://localhost:5000/api/payroll
+Authorization: Bearer {{token}}
+
+### List Announcements
+GET http://localhost:5000/api/announcements
+Authorization: Bearer {{token}}
