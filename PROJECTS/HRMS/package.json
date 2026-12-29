@@ -11,4 +11,5 @@
     "seed": "npm --prefix server run seed",
     "build": "npm --prefix client run build"
   }
+
 }
